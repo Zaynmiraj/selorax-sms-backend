@@ -4,10 +4,10 @@
   "description": "SeloraX Messaging - SMS notification app for SeloraX marketplace",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js",
-    "start:bun": "bun index.js",
-    "build": "echo \"No build step required\""
+    "dev": "node init && nodemon index.js",
+    "start": "node init && node index.js",
+    "start:bun": "node init && bun index.js",
+    "build": "node init && echo \"No build step required\""
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
