@@ -3,4 +3,4 @@ node_modules/
 CLAUDE.md
 # Output of scripts/export-for-platform.js (store data)
 platform-export*.json
-config.bat
+.env*
